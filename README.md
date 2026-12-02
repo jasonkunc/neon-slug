@@ -7,7 +7,7 @@
 ![PHP 7.4+](https://img.shields.io/badge/PHP-7.4%2B-black)
 ![Contrast: WCAG AAA](https://img.shields.io/badge/contrast-WCAG%20AAA-black)
 
-![Neon Slug screenshot](screenshot.png)
+![Neon Slug screenshot one](Screenshot_1.png) ![Neon Slug screenshot two](Screenshot_2.png) 
 
 Neon Slug takes the neo-brutalist look (flat saturated color, thick black outlines, hard offset shadows, heavy uppercase type) and builds it on a strict accessibility foundation. Every piece of text in the theme's templates is black on a bright color, white on black, or black on white, so contrast is never a trade-off for style.
 
